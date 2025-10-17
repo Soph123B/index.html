@@ -1,0 +1,673 @@
+
+/* GLASS TEMPLATE CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.template-glass {
+    font-family: 'Inter', sans-serif;
+    background: #3d5a80;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND BLOBS */
+.glass-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.5;
+}
+
+.blob-1 {
+    width: 400px;
+    height: 400px;
+    background: #ffecd2;
+    top: -100px;
+    left: -100px;
+    animation: blob-float-1 20s infinite;
+}
+
+.blob-2 {
+    width: 500px;
+    height: 500px;
+    background: #fcb69f;
+    bottom: -150px;
+    right: -150px;
+    animation: blob-float-2 25s infinite;
+}
+
+.blob-3 {
+    width: 350px;
+    height: 350px;
+    background: #ff6b9d;
+    top: 50%;
+    right: 30%;
+    animation: blob-float-3 30s infinite;
+}
+
+@keyframes blob-float-1 {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(100px, 100px); }
+}
+
+@keyframes blob-float-2 {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(-80px, -80px); }
+}
+
+@keyframes blob-float-3 {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(50px, -50px); }
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* GLASS CARD EFFECT */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    color: #ffffff;
+}
+
+/* HEADER */
+.glass-header {
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(20px);
+    background: rgba(26, 26, 46, 0.8);
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-glass {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.logo-glass img {
+    height: 40px;
+}
+
+.nav-glass {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+}
+
+.nav-glass a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav-glass a:hover {
+    opacity: 0.7;
+}
+
+.btn-glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-glass:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* HERO */
+.hero-glass {
+    padding: 100px 0;
+}
+
+.hero-card {
+    text-align: center;
+    padding: 60px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 30px;
+}
+
+.hero-card h1 {
+    font-size: 64px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.tagline {
+    font-size: 24px;
+    opacity: 0.9;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.description {
+    font-size: 16px;
+    opacity: 0.7;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.btn-primary-glass {
+    background: #ffecd2;
+    color: #ffffff;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.btn-primary-glass:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn-secondary-glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 15px 35px;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-secondary-glass:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.hero-social-glass {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.hero-social-glass a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.hero-social-glass a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.hero-social-glass svg {
+    width: 18px;
+    height: 18px;
+    stroke: #ffffff;
+}
+
+/* ABOUT SECTION */
+.about-glass {
+    padding: 80px 0;
+}
+
+.about-glass h2 {
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+.about-glass .glass-card {
+    margin-bottom: 30px;
+}
+
+.about-glass .glass-card h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.about-glass .glass-card p {
+    color: #ffffff;
+    opacity: 0.9;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.stat-box {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.stat-value {
+    font-size: 36px;
+    font-weight: 700;
+    color: #ffecd2;
+    margin-bottom: 8px;
+}
+
+.stat-label {
+    font-size: 14px;
+    opacity: 0.7;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* FEATURES SECTION */
+.features-glass {
+    padding: 80px 0;
+}
+
+.features-glass h2 {
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.features-glass .glass-card {
+    text-align: center;
+    padding: 40px 30px;
+    transition: transform 0.3s;
+}
+
+.features-glass .glass-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.features-glass .glass-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.features-glass .glass-card p {
+    opacity: 0.8;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* TOKENOMICS SECTION */
+.tokenomics-glass {
+    padding: 80px 0;
+}
+
+.tokenomics-glass h2 {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+.tokenomics-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.tokenomics-glass .glass-card {
+    padding: 40px;
+}
+
+.tokenomics-glass .glass-card h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #ffecd2;
+}
+
+.token-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.info-row span {
+    opacity: 0.7;
+    color: #ffffff;
+}
+
+.info-row strong {
+    color: #ffecd2;
+    font-weight: 600;
+}
+
+.distribution-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.bar-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bar-item span {
+    color: #ffffff;
+    opacity: 0.9;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.bar {
+    height: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ffecd2, #ff6b9d);
+    border-radius: 15px;
+    transition: width 1s ease;
+}
+
+/* ROADMAP SECTION */
+.roadmap-glass {
+    padding: 80px 0;
+}
+
+.roadmap-glass h2 {
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+.roadmap-timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.roadmap-phase {
+    display: flex;
+    flex-direction: column;
+}
+
+.roadmap-phase .glass-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 35px;
+    transition: transform 0.3s ease;
+}
+
+.roadmap-phase .glass-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.roadmap-phase .glass-card h3 {
+    font-size: 24px;
+    color: #ffecd2;
+    margin-bottom: 10px;
+}
+
+.roadmap-phase .glass-card h4 {
+    font-size: 18px;
+    color: #ff6b9d;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.roadmap-phase .glass-card ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.roadmap-phase .glass-card li {
+    padding: 10px 0;
+    color: #ffffff;
+    opacity: 0.9;
+    position: relative;
+    padding-left: 20px;
+}
+
+.roadmap-phase .glass-card li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #ff6b9d;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer-glass {
+    padding: 60px 0 30px;
+}
+
+.footer-card {
+    padding: 40px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.footer-brand {
+    flex: 1;
+}
+
+.footer-brand h3 {
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.footer-brand p {
+    color: #ffffff;
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+.footer-social {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-social a {
+    color: #ffffff;
+    text-decoration: none;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-social a:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.footer-social svg {
+    width: 20px;
+    height: 20px;
+    fill: #ffffff;
+}
+
+.copyright {
+    text-align: center;
+    opacity: 0.5;
+    color: #ffffff;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .hero-card {
+        padding: 40px 20px;
+    }
+    
+    .hero-card h1 {
+        font-size: 48px;
+    }
+    
+    .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .tokenomics-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .roadmap-timeline {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .glass-header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .nav-glass {
+        gap: 20px;
+    }
+    
+    .hero-card h1 {
+        font-size: 42px;
+    }
+    
+    .hero-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .roadmap-timeline {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-card {
+        padding: 30px 15px;
+    }
+    
+    .hero-card h1 {
+        font-size: 32px;
+    }
+    
+    .tagline {
+        font-size: 18px;
+    }
+    
+    h2 {
+        font-size: 32px;
+    }
+}
